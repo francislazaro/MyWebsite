@@ -1,0 +1,16 @@
+/* Page styling */
+body {
+    background: lightblue;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: black;
+}
+
+/* Animated red box */
+#box {
+    width: 100px;
+    height: 100px;
+    background: red;
+    position: relative;
+    margin: 20px auto;
+}
